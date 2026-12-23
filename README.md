@@ -10,7 +10,6 @@
 [![Status](https://img.shields.io/badge/Status-Active-22c55e?style=for-the-badge)](https://quinlan.web.id)
 [![Telegram](https://img.shields.io/badge/Contact-@quinlansilk-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/quinlansilk)
 
-> **Catatan Repositori:** Repositori ini hanya berfungsi sebagai **halaman showcase & dokumentasi publik** untuk memperkenalkan Quinlan Studio. Seluruh *source code* aplikasi, backend, dan mesin pemrosesan video bersifat **tertutup (private)** dan tidak dipublikasikan di sini.
 
 </div>
 
@@ -83,7 +82,7 @@ Baca selengkapnya di:
 
 ## Disclaimer
 
-Quinlan Studio adalah proyek independen dan **tidak berafiliasi, didukung, maupun disponsori** oleh TikTok (ByteDance) atau WhatsApp (Meta). Pastikan Anda hanya memproses video milik Anda sendiri atau konten yang Anda miliki izinnya.
+Quinlan Studio adalah proyek independen dan **tidak berafiliasi, didukung, maupun disponsori** oleh pihak lain atau WhatsApp (Meta). Pastikan Anda hanya memproses video milik Anda sendiri atau konten yang Anda miliki izinnya.
 
 ---
 
