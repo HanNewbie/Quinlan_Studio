@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quinlan Studio — Optimasi Video HD TikTok, HDR &amp; Status WhatsApp</title>
+  <meta
+    name="description"
+    content="Platform optimasi video online untuk menjaga ketajaman video TikTok (SDR & HDR), konversi SDR ke HLG HDR 10-bit, TikTok Analyzer, dan Bot Status WhatsApp HD."
+  />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #09090b;
+      --surface: #111114;
+      --border: #27272a;
+      --text: #fafafa;
+      --muted: #a1a1aa;
+      --dim: #71717a;
+      --emerald: #34d399;
+      --emerald-bg: rgba(16, 185, 129, 0.12);
+      --emerald-border: rgba(16, 185, 129, 0.32);
+      --amber: #fbbf24;
+      --amber-bg: rgba(245, 158, 11, 0.12);
+      --amber-border: rgba(245, 158, 11, 0.32);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 56px 20px 40px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-bottom: 44px;
+    }
+
+    .logo {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: -0.025em;
+    }
+
+    .subtitle {
+      max-width: 520px;
+      margin: 12px auto 24px;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .actions {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: #10b981;
+      color: #09090b;
+    }
+
+    .btn-primary:hover {
+      background: #34d399;
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: #52525b;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--dim);
+      margin: 0 0 18px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+
+    .card.wide {
+      grid-column: 1 / -1;
+    }
+
+    .card.disabled {
+      opacity: 0.65;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .index {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.72rem;
+      color: var(--dim);
+    }
+
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 500;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--emerald-border);
+      background: var(--emerald-bg);
+      color: var(--emerald);
+    }
+
+    .badge.warn {
+      border-color: var(--amber-border);
+      background: var(--amber-bg);
+      color: var(--amber);
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .notice {
+      margin-top: 28px;
+      padding: 18px 20px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: rgba(24, 24, 27, 0.5);
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #18181b;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.78rem;
+      color: var(--dim);
+    }
+
+    footer a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <img src="assets/logo.png" alt="Quinlan Studio Logo" class="logo" />
+      <h1>Quinlan Studio</h1>
+      <p class="subtitle">
+        Platform pemrosesan video untuk membantu kreator menyiapkan video TikTok
+        dan Status WhatsApp dengan tampilan tetap tajam, pemutaran lebih halus, dan kualitas asli terjaga.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://quinlan.web.id" target="_blank" rel="noopener noreferrer">
+          Kunjungi quinlan.web.id →
+        </a>
+        <a class="btn btn-secondary" href="https://t.me/quinlansilk" target="_blank" rel="noopener noreferrer">
+          Hubungi via Telegram
+        </a>
+      </div>
+    </header>
+
+    <section>
+      <h2 class="section-title">Fitur Utama</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-top">
+            <span class="index">01</span>
+            <span class="badge">Tersedia</span>
+          </div>
+          <h3>Video Optimization</h3>
+          <p>Optimasi video siap unggah ke TikTok agar detail visual dan kejernihan tetap terjaga maksimal.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="index">02</span>
+            <span class="badge">Tersedia</span>
+          </div>
+          <h3>SDR to HDR Converter</h3>
+          <p>Ubah video standar (SDR) menjadi HLG HDR 10-bit dengan kontrol nits, kontras, saturasi, dan ketajaman.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <span class="index">03</span>
+            <span class="badge">Tersedia</span>
+          </div>
+          <h3>TikTok Analyzer</h3>
+          <p>Analisis detail teknis video TikTok dari tautan publik: resolusi, FPS, bitrate, codec, dan ukuran file.</p>
+        </article>
+
+        <article class="card disabled">
+          <div class="card-top">
+            <span class="index">04</span>
+            <span class="badge warn">Dalam Perbaikan</span>
+          </div>
+          <h3>Interpolation</h3>
+          <p>Tingkatkan kehalusan frame rate video hingga 120 FPS (maks. 1080p &amp; 30 detik) langsung di browser.</p>
+        </article>
+
+        <article class="card wide">
+          <div class="card-top">
+            <span class="index">05</span>
+            <span class="badge">Tersedia</span>
+          </div>
+          <h3>Status WhatsApp HD</h3>
+          <p>Kirim video atau gambar ke Bot WhatsApp Quinlan sebagai Dokumen, lalu langsung Forward ke Status agar hasil tetap jernih seperti aslinya.</p>
+        </article>
+      </div>
+    </section>
+
+    <aside class="notice">
+      <strong>Catatan:</strong> Halaman ini adalah replika promosi/showcase statis tanpa backend maupun source code mesin pemrosesan. Quinlan Studio tidak berafiliasi dengan TikTok (ByteDance) atau WhatsApp (Meta).
+    </aside>
+
+    <footer>
+      <span>© 2026 Quinlan Studio</span>
+      <div>
+        <a href="https://quinlan.web.id/privacy" target="_blank" rel="noopener noreferrer">Kebijakan Privasi</a>
+        &nbsp;·&nbsp;
+        <a href="https://quinlan.web.id/terms" target="_blank" rel="noopener noreferrer">Syarat &amp; Ketentuan</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
