@@ -17,7 +17,7 @@
 
 ## About Quinlan Studio
 
-**Quinlan Studio** is a web studio built to help content creators prep their videos before posting to TikTok or WhatsApp Status—keeping visuals sharp, details intact, and colors looking consistent.
+**Quinlan Studio** is a web studio built to help content creators prep their videos before posting to TikTok or WhatsApp Status keeping visuals sharp, details intact, and colors looking consistent.
 
 Just head to [**quinlan.web.id**](https://quinlan.web.id), pick the tool you need, upload your video, wait a moment, and download the result.
 
